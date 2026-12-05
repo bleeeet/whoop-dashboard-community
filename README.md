@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="WHOOP 私人健康网站：网页 OAuth 授权，每天 09:00 / 12:00 云端同步，查看睡眠、恢复、负荷图表与周报（右侧仪表盘为示意数据）">
+</p>
+
 # WHOOP 通用版 · Workbuddy 一键部署
 
 把压缩包交给 Workbuddy，说一句 **“一键部署”**，就可以开始部署自己的 WHOOP 健康网站。

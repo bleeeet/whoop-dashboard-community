@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">WHOOP 私人健康网站 · whoop-dashboard-community</title>
+<desc id="desc">自己部署的 WHOOP 健康网站：网页 OAuth 授权，每天北京时间 09:00 和 12:00 云端同步，查看睡眠、恢复、负荷图表，可选 DeepSeek 分析和每周周报。右侧仪表盘为示意数据，并非真实健康数据。</desc>
+<rect width="1200" height="400" rx="24" fill="#0A0A0A"/>
+<g font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, sans-serif">
+<g id="title-block">
+  <text x="64" y="84" font-family="&quot;SF Mono&quot;, Menlo, monospace" font-size="18" fill="#8A8F94" letter-spacing="1">SELF-HOSTED · WHOOP API · 中文</text>
+  <text x="64" y="150" font-size="54" font-weight="700" fill="#F5F5F5">WHOOP 私人健康网站</text>
+  <text x="64" y="198" font-size="26" fill="#F5F5F5">手环数据，放进只属于你的网站</text>
+  <text x="64" y="234" font-size="20" fill="#8A8F94">睡眠 · 恢复 · HRV · 负荷趋势，可选 DeepSeek 分析与每周周报</text>
+  <g transform="translate(64 270)"><rect width="170" height="44" rx="22" fill="#131519" stroke="#26292C"/><text x="85.0" y="29" text-anchor="middle" font-size="20" fill="#F5F5F5">网页 OAuth 授权</text></g><path d="M242 292 h18 m-6 -6 l6 6 l-6 6" fill="none" stroke="#8A8F94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(268 270)"><rect width="196" height="44" rx="22" fill="#131519" stroke="#26292C"/><text x="98.0" y="29" text-anchor="middle" font-size="20" fill="#F5F5F5">每天 09:00 / 12:00</text></g><path d="M472 292 h18 m-6 -6 l6 6 l-6 6" fill="none" stroke="#8A8F94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(498 270)"><rect width="152" height="44" rx="22" fill="#131519" stroke="#26292C"/><text x="76.0" y="29" text-anchor="middle" font-size="20" fill="#F5F5F5">图表 · 周报</text></g>
+  <text x="64" y="356" font-family="&quot;SF Mono&quot;, Menlo, monospace" font-size="18" fill="#8A8F94">交给 Workbuddy，说「一键部署」</text>
+</g>
+<g id="project-proof">
+  <rect x="704" y="40" width="440" height="320" rx="20" fill="#131519" stroke="#26292C"/>
+  <text x="732" y="80" font-size="20" font-weight="600" fill="#F5F5F5">健康工作台</text>
+  <g transform="translate(1028 60)"><rect width="92" height="30" rx="15" fill="none" stroke="#FFDE00" stroke-dasharray="4 3"/><text x="46" y="21" text-anchor="middle" font-size="18" fill="#FFDE00">示意数据</text></g>
+  <g transform="translate(792 148)">
+  <circle r="44" fill="none" stroke="#26292C" stroke-width="10"/>
+  <circle r="44" fill="none" stroke="#16EC06" stroke-width="10" stroke-linecap="round" stroke-dasharray="232.2 276.5" transform="rotate(-90)"/>
+  <text y="9" text-anchor="middle" font-size="26" font-weight="700" fill="#F5F5F5">84%</text>
+  <text y="80" text-anchor="middle" font-size="20" fill="#8A8F94">睡眠</text>
+</g>
+  <g transform="translate(924 148)">
+  <circle r="44" fill="none" stroke="#26292C" stroke-width="10"/>
+  <circle r="44" fill="none" stroke="#FFDE00" stroke-width="10" stroke-linecap="round" stroke-dasharray="160.3 276.5" transform="rotate(-90)"/>
+  <text y="9" text-anchor="middle" font-size="26" font-weight="700" fill="#F5F5F5">58%</text>
+  <text y="80" text-anchor="middle" font-size="20" fill="#8A8F94">恢复</text>
+</g>
+  <g transform="translate(1056 148)">
+  <circle r="44" fill="none" stroke="#26292C" stroke-width="10"/>
+  <circle r="44" fill="none" stroke="#0093E7" stroke-width="10" stroke-linecap="round" stroke-dasharray="163.2 276.5" transform="rotate(-90)"/>
+  <text y="9" text-anchor="middle" font-size="26" font-weight="700" fill="#F5F5F5">12.4</text>
+  <text y="80" text-anchor="middle" font-size="20" fill="#8A8F94">负荷</text>
+</g>
+  <line x1="732" y1="258" x2="1116" y2="258" stroke="#26292C"/>
+  <text x="732" y="286" font-size="18" fill="#8A8F94">7 日恢复分</text>
+  <rect x="734" y="293.7" width="34" height="40.3" rx="5" fill="#16EC06"/><rect x="792" y="301.5" width="34" height="32.5" rx="5" fill="#FFDE00"/><rect x="850" y="311.0" width="34" height="23.0" rx="5" fill="#FFDE00"/><rect x="908" y="297.0" width="34" height="37.0" rx="5" fill="#FFDE00"/><rect x="966" y="288.6" width="34" height="45.4" rx="5" fill="#16EC06"/><rect x="1024" y="317.8" width="34" height="16.2" rx="5" fill="#FF0026"/><rect x="1082" y="298.7" width="34" height="35.3" rx="5" fill="#FFDE00"/>
+</g>
+</g>
+</svg>
